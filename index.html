@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIA Takaful | Private Wealth & Protection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #ffffff; color: #0f172a; scroll-behavior: smooth; }
+        
+        .bento-card { background: #ffffff; border: 1px solid #e2e8f0; transition: all 0.4s ease; }
+        .bento-card:hover { border-color: #dc2626; box-shadow: 0 10px 30px rgba(220, 38, 38, 0.05); transform: translateY(-4px); }
+        
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .accordion-item.active .accordion-content { max-height: 300px; }
+        .accordion-item.active .plus-icon { transform: rotate(45deg); color: #dc2626; }
+
+        .timeline-line { background: linear-gradient(to bottom, #dc2626, #f1f5f9); }
+        
+        .text-gradient-red { 
+            background: linear-gradient(to right, #ef4444, #dc2626); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+        }
+        
+        input[type=range] { -webkit-appearance: none; background: #f1f5f9; height: 6px; border-radius: 10px; width: 100%; }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px; width: 24px; border-radius: 50%;
+            background: #dc2626; cursor: pointer;
+            border: 4px solid white; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Floating WhatsApp Pulse */
+        @keyframes shadow-pulse {
+            0% { box-shadow: 0 0 0 0px rgba(34, 197, 94, 0.4); }
+            100% { box-shadow: 0 0 0 20px rgba(34, 197, 94, 0); }
+        }
+        .whatsapp-float { animation: shadow-pulse 2s infinite; }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/YOUR_NUMBER" class="whatsapp-float fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.06 3.973L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+    <nav class="max-w-7xl mx-auto px-6 py-10 flex justify-between items-center border-b border-slate-50">
+        <div class="text-2xl font-extrabold tracking-tighter">
+            <span class="text-slate-900 font-black">AIA</span> <span class="text-red-600 underline decoration-4 underline-offset-4 font-black">TAKAFUL</span>
+        </div>
+        <div class="hidden md:flex space-x-10 text-xs font-bold uppercase tracking-[0.2em] text-slate-400">
+            <a href="#focus" class="hover:text-red-600 transition">Expertise</a>
+            <a href="#about" class="hover:text-red-600 transition">The Agent</a>
+            <a href="#compare" class="hover:text-red-600 transition">Ethical Choice</a>
+            <a href="#contact" class="px-6 py-3 bg-slate-900 text-white rounded-full hover:bg-red-600 transition shadow-lg">Book Consultation</a>
+        </div>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-6 pt-20 pb-40">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-up">
+                <span class="text-red-600 font-bold tracking-[0.3em] text-xs uppercase mb-6 block">Legacy Architect</span>
+                <h1 class="text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-10 text-slate-900">
+                    Legacy <br>Planning <span class="text-gradient-red italic underline decoration-8 decoration-red-100">Redefined.</span>
+                </h1>
+                <p class="text-lg text-slate-500 max-w-lg mb-12 leading-relaxed">
+                    Protecting the future of Malaysian families through Shariah-compliant wealth solutions and personalized Hibah structures.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <a href="#calculator" class="px-10 py-5 bg-red-600 text-white rounded-2xl font-bold text-lg hover:bg-red-700 transition shadow-xl shadow-red-100 text-center">Estimate Hibah</a>
+                    <a href="#focus" class="px-10 py-5 border border-slate-200 text-slate-900 rounded-2xl font-bold text-lg hover:bg-slate-50 transition text-center">Our Expertise</a>
+                </div>
+            </div>
+            <div class="relative" data-aos="zoom-out">
+                <div class="rounded-[3rem] overflow-hidden border border-slate-100 shadow-2xl aspect-[4/5]">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-3xl shadow-xl border border-slate-50 max-w-xs hidden md:block" data-aos="fade-up" data-aos-delay="400">
+                    <p class="text-red-600 font-bold text-xs uppercase mb-2">My Promise</p>
+                    <p class="text-slate-800 text-sm font-medium italic">"I don't sell certificates. I build safety nets for the people you love."</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-32 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="order-2 lg:order-1" data-aos="fade-right">
+                    <h2 class="text-4xl font-bold mb-8 tracking-tighter">Certified <span class="text-red-600">AIA Life Planner</span></h2>
+                    <p class="text-slate-500 text-lg leading-relaxed mb-6">
+                        With over [X] years of experience in Shariah-compliant financial planning, I specialize in helping high-net-worth individuals and young families navigate the complexities of wealth preservation.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-4 bento-card rounded-2xl">
+                            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-lg flex items-center justify-center font-bold italic">A</div>
+                            <span class="font-bold text-slate-800">AIA Million Dollar Club Qualifier</span>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 bento-card rounded-2xl">
+                            <div class="w-10 h-10 bg-red-50 text-red-600 rounded-lg flex items-center justify-center font-bold">📜</div>
+                            <span class="font-bold text-slate-800">Islamic Financial Planner (IFP) Certified</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2" data-aos="fade-left">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-50 p-8 rounded-[2rem] text-center">
+                            <h4 class="text-4xl font-black text-slate-900 mb-2">500+</h4>
+                            <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Lives Covered</p>
+                        </div>
+                        <div class="bg-red-600 p-8 rounded-[2rem] text-center text-white">
+                            <h4 class="text-4xl font-black mb-2">RM 50M</h4>
+                            <p class="text-xs font-bold text-red-200 uppercase tracking-widest">Hibah Managed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="compare" class="max-w-7xl mx-auto px-6 py-32 bg-slate-50 rounded-[4rem] my-20">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-4xl md:text-5xl font-bold tracking-tighter mb-4">The <span class="text-red-600">Ethical</span> Choice</h2>
+            <p class="text-slate-500">How Takaful differs from conventional models.</p>
+        </div>
+        
+        <div class="overflow-x-auto" data-aos="fade-up">
+            <table class="w-full text-left border-collapse bg-white rounded-3xl overflow-hidden shadow-sm">
+                <thead>
+                    <tr class="bg-slate-900 text-white">
+                        <th class="p-8 font-bold uppercase tracking-widest text-xs">Feature</th>
+                        <th class="p-8 font-bold uppercase tracking-widest text-xs">Conventional Insurance</th>
+                        <th class="p-8 font-bold uppercase tracking-widest text-xs text-red-400 italic">AIA Takaful</th>
+                    </tr>
+                </thead>
+                <tbody class="text-slate-600">
+                    <tr class="border-b border-slate-100">
+                        <td class="p-8 font-bold text-slate-900">Model</td>
+                        <td class="p-8">Profit-oriented risk transfer</td>
+                        <td class="p-8 font-semibold text-red-600 bg-red-50/30">Community-based risk sharing</td>
+                    </tr>
+                    <tr class="border-b border-slate-100">
+                        <td class="p-8 font-bold text-slate-900">Fund Growth</td>
+                        <td class="p-8">Broad Investment</td>
+                        <td class="p-8 font-semibold text-red-600 bg-red-50/30">100% Shariah-Compliant</td>
+                    </tr>
+                    <tr>
+                        <td class="p-8 font-bold text-slate-900">Benefits</td>
+                        <td class="p-8">Policy Holder Benefits</td>
+                        <td class="p-8 font-semibold text-red-600 bg-red-50/30">Mutual Assistance (Ta'awun)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="timeline" class="max-w-7xl mx-auto px-6 py-32">
+        <h2 class="text-center text-5xl font-bold tracking-tighter mb-20">Your <span class="italic text-red-600">Evolution</span></h2>
+        <div class="relative max-w-4xl mx-auto">
+            <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 timeline-line hidden md:block"></div>
+            <div class="relative mb-20 md:flex items-center justify-between" data-aos="fade-right">
+                <div class="md:w-5/12 bento-card p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold text-red-600">Career Start</h3>
+                    <p class="text-slate-500 text-sm mt-2 italic text-balance">"Protecting your future self from medical inflation and unexpected costs."</p>
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-red-600 rounded-full z-10 hidden md:block"></div>
+                <div class="md:w-5/12"></div>
+            </div>
+            <div class="relative mb-20 md:flex items-center justify-between flex-row-reverse" data-aos="fade-left">
+                <div class="md:w-5/12 bento-card p-8 rounded-3xl border-red-100">
+                    <h3 class="text-xl font-bold text-red-600">Family Growth</h3>
+                    <p class="text-slate-500 text-sm mt-2 italic">"Securing your children's education and ensuring your home stays their home."</p>
+                </div>
+                <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-red-600 rounded-full z-10 hidden md:block"></div>
+                <div class="md:w-5/12"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="max-w-7xl mx-auto px-6 py-40">
+        <div class="bg-white border border-slate-100 rounded-[4rem] p-12 md:p-24 shadow-2xl relative overflow-hidden">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h2 class="text-5xl font-bold mb-8 tracking-tighter text-slate-900 italic">Impact Analyst.</h2>
+                    <p class="text-slate-500 text-lg mb-12">How much monthly income would your family need to replace? Slide to calculate.</p>
+                    <div class="space-y-12">
+                        <div class="relative">
+                            <div class="flex justify-between mb-6">
+                                <span class="text-sm font-bold uppercase tracking-widest text-slate-400 font-bold">Monthly Expenses</span>
+                                <span id="currentVal" class="text-2xl font-bold text-red-600">RM 5,000</span>
+                            </div>
+                            <input type="range" id="hibahSlider" min="2000" max="30000" step="500" value="5000">
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-900 rounded-[3rem] p-12 text-center text-white shadow-2xl border-t-8 border-red-600">
+                    <p class="text-slate-400 uppercase tracking-widest text-xs font-bold mb-4">Recommended Legacy Fund</p>
+                    <div class="text-7xl font-black text-white tracking-tighter mb-10" id="totalResult">RM 600k</div>
+                    <button class="w-full py-6 bg-red-600 text-white rounded-2xl font-bold text-xl hover:bg-red-700 transition">Get My Report</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto px-6 py-32">
+        <h2 class="text-4xl font-bold mb-16 text-center tracking-tighter">Common <span class="text-red-600">Queries</span></h2>
+        <div class="space-y-4">
+            <div class="accordion-item bento-card rounded-3xl p-8 cursor-pointer" onclick="toggleAccordion(this)">
+                <div class="flex justify-between items-center"><h4 class="font-bold text-lg">Why Hibah over a regular Will?</h4><span class="plus-icon transition-transform text-2xl">+</span></div>
+                <div class="accordion-content"><p class="pt-6 text-slate-500 text-lg">Hibah provides immediate liquidity. Unlike a Will, it bypasses the Faraid process, meaning your beneficiaries receive funds within weeks rather than months or years.</p></div>
+            </div>
+            <div class="accordion-item bento-card rounded-3xl p-8 cursor-pointer" onclick="toggleAccordion(this)">
+                <div class="flex justify-between items-center"><h4 class="font-bold text-lg">Is Takaful for Muslims only?</h4><span class="plus-icon transition-transform text-2xl">+</span></div>
+                <div class="accordion-content"><p class="pt-6 text-slate-500 text-lg">No. Takaful is an ethical, cooperative insurance model based on transparency. It is open to all who appreciate Shariah-compliant and fair financial practices.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 text-center border-t border-slate-50 bg-slate-50/30">
+        <p class="text-slate-400 font-bold uppercase tracking-[0.3em] text-xs mb-8">Let's craft your masterpiece.</p>
+        <div class="flex flex-col md:flex-row justify-center gap-12 text-2xl font-bold text-slate-900">
+            <a href="mailto:office@aia.com" class="hover:text-red-600 transition border-b-4 border-red-600">Email</a>
+            <a href="https://wa.me/YOUR_NUMBER" class="hover:text-red-600 transition border-b-4 border-red-600">WhatsApp</a>
+        </div>
+        <p class="mt-32 text-slate-400 text-xs font-bold uppercase tracking-widest">&copy; 2026 AIA Takaful Consultant. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        const slider = document.getElementById('hibahSlider');
+        const currentVal = document.getElementById('currentVal');
+        const totalResult = document.getElementById('totalResult');
+        
+        slider.oninput = function() {
+            const val = parseInt(this.value);
+            currentVal.innerText = `RM ${val.toLocaleString()}`;
+            totalResult.innerText = `RM ${(val * 12 * 10 / 1000)}k`;
+        };
+
+        function toggleAccordion(element) {
+            element.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
